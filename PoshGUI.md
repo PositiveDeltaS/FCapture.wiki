@@ -18,7 +18,8 @@
 * Step 8: Click on the "Designer" menu at the top
 * Step 9: Click on the "Events" menu, then click on the "<>" symbol next to the "Click" checkbox
 * Step 10: Type: "Resize-Window -Window $Form" into the textbox | (Resize-Window is our function, -Window is our argument name within the function, $Form is the argument we pass into the function)
-* Step 11: Click on the "Code" menu, then near the bottom left click the blue "PS1" build link
+* Step 11: Click on "Code" menu, then click on "Logic" tab and delete the procedurally generated line of text inserted at the top"function Resize-Window -Window $Form { }"
+* Step 12: Click on the "Code" menu, then near the bottom left click the blue "PS1" build link
 
 **How to add a checkbox and map to a function:** 
 * Step 1:
