@@ -3,4 +3,5 @@
 * [PoshGUI](https://github.com/PositiveDeltaS/FCapture/wiki/PoshGUI)
    * [Example 1]
    * [Example 2]
-* [Next Step]
+* [Add Functionality To Buttons]
+* [Add logging]
