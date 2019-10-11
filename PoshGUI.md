@@ -1,4 +1,11 @@
-## How create main window:
+This page contains basic tutorials for using PoshGUI
+
+[Creating a main window](#How-to-create-a-main-window)  
+[Creating a button](#How-to-add-a-button)  
+[Creating a checkbox](#How-to-add-a-checkbox)  
+
+
+## How to create a main window:
 * Step 1: Visit [PoshGUI Editor](https://poshgui.com/Editor)
 * Step 2: By default it will create a blank main window  
 ![](https://user-images.githubusercontent.com/32377243/66618109-d1d72f00-eb8c-11e9-9dd7-4113cfbca2df.png)
@@ -17,5 +24,5 @@
 
 [Mapping a button to a function](https://github.com/PositiveDeltaS/FCapture/wiki/Mapping-a-button-to-a-function)
 
-**How to add a checkbox and map to a function:** 
+## How to add a checkbox:** 
 * Step 1:
