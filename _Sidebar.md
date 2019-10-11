@@ -2,5 +2,5 @@
 * [Git Command and Flow](https://github.com/PositiveDeltaS/FCapture/wiki/Git-Command-and-Flow)
 * [Using PoshGUI](https://github.com/PositiveDeltaS/FCapture/wiki/PoshGUI)
    * [Mapping a function to a button](https://github.com/PositiveDeltaS/FCapture/wiki/Mapping-a-button-to-a-function)
-   * [Mapping a function to a checkbox]
+   * [Mapping a function to a checkbox](https://github.com/PositiveDeltaS/FCapture/wiki/Mapping-a-checkbox-to-a-function)
 * [Add logging]
