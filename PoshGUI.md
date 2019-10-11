@@ -24,5 +24,14 @@ This page contains basic tutorials for using PoshGUI
 
 [Mapping a button to a function](https://github.com/PositiveDeltaS/FCapture/wiki/Mapping-a-button-to-a-function)
 
-## How to add a checkbox:** 
-* Step 1:
+## How to add a checkbox:
+* Step 1:  Click on "Checkbox" under tools  
+![](https://user-images.githubusercontent.com/32377243/66625166-06a4af80-eba8-11e9-9b13-b48ad352a804.png)
+* Step 2: Place checkbox in desired place by dragging the checkbox while it is selected
+![](https://user-images.githubusercontent.com/32377243/66625234-466b9700-eba8-11e9-98b6-234c283c2c18.png)  
+* Step 3: Click on the "Appearance" drop-down menu on the right  
+![](https://user-images.githubusercontent.com/32377243/66625813-aa8f5a80-ebaa-11e9-8fd8-9a492a450a9c.png)
+* Step 4: Under the "text" field, change "button" to the desired name of the button  
+![](https://user-images.githubusercontent.com/32377243/66625888-035ef300-ebab-11e9-8a72-1b262bcf7638.png)
+
+[Mapping a checkbox to a function](https://github.com/PositiveDeltaS/FCapture/wiki/Mapping-a-checkbox-to-a-function)
