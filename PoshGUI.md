@@ -1,8 +1,9 @@
 # Table of Contents
-[Creating a main window](#How-to-create-a-main-window)  
-[Creating a button](#How-to-add-a-button)  
-[Creating a checkbox](#How-to-add-a-checkbox)  
+* [Creating a main window](#How-to-create-a-main-window)  
+* [Creating a button](#How-to-add-a-button)  
+* [Creating a checkbox](#How-to-add-a-checkbox)  
 
+This page contains tutorials on how to perform basic actions with PoshGUI  
 
 ## How to create a main window:
 * Step 1: Visit [PoshGUI Editor](https://poshgui.com/Editor)
