@@ -1,5 +1,4 @@
-This page contains basic tutorials for using PoshGUI
-
+# Table of Contents
 [Creating a main window](#How-to-create-a-main-window)  
 [Creating a button](#How-to-add-a-button)  
 [Creating a checkbox](#How-to-add-a-checkbox)  
