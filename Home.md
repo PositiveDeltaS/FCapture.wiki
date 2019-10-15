@@ -10,7 +10,7 @@ Welcome to the FCapture wiki!
 * [Retrieve all connected drives](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-psdrive?view=powershell-6)
 * [Convert anything to CSV format and save to file](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/export-csv?view=powershell-6)
 * [Retrieve system date and time](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-date?view=powershell-6)
-* [Retrieve file hash to ensure recorded data has been altered](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-filehash?view=powershell-6)
+* [Retrieve file hash to ensure recorded data has not been altered](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-filehash?view=powershell-6)
 * [Save output or retrieved information to file](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/out-file?view=powershell-6)
 
 **Helpful Links:**
