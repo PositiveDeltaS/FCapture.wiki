@@ -12,6 +12,10 @@ Welcome to the FCapture wiki!
 * [Retrieve system date and time](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-date?view=powershell-6)
 * [Retrieve file hash to ensure recorded data has not been altered](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-filehash?view=powershell-6)
 * [Save output or retrieved information to file](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/out-file?view=powershell-6)
+* [Import CSV file to convert into nicely organized PS table](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/import-csv?view=powershell-6)
+* [Prompt user for console input](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/read-host?view=powershell-6)
+* [Wait for event to occur](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/wait-event?view=powershell-6)
+
 
 **Helpful Links:**
 * [PowerShell Punctuation Guide](https://www.red-gate.com/simple-talk/sysadmin/powershell/the-complete-guide-to-powershell-punctuation/)
