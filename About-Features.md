@@ -3,4 +3,5 @@ After executing F-Capture and clicking Accept, there is the option "Advanced" bu
 
 ### checkbox-1-name
 Triggers functions >> functionxxx , funtionxxx
+
 Description:
