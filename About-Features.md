@@ -1,12 +1,13 @@
 # About Features
 After executing F-Capture and clicking Accept, there is the option "Advanced" button.  This describes what each checkbox does and the functions it triggers.
 
-
+Template
 ### <feature name >
-**What checkbox triggers this feature?**
+Triggers functions >> xxxxxxxxx
 
-**Provide a discription of this feature
->
+Description:
+>xxxxxxxxxx xxxxx xxxxxx xxxxxx
+
 ---
 ### Drive Imaging
 Triggers functions >> Set-Disks-List, Disk-Image
