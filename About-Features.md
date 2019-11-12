@@ -35,7 +35,7 @@ Description:
 Triggers functions >> Packet-Capture-Start, Packet-Capture-Stop
 
 Description:
->Starts a [Wireshark](https://www.wireshark.org/) session to capture network packets.
+>Starts a Netsh Trace with the the scenarios InternetClient, InternetServer, NetConnection that captures packages to and etl file viewable in Microsoft Message Analyzer.
 ---
 ### Scan Registry
 Triggers functions >> Scan-Registry
