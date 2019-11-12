@@ -35,7 +35,7 @@ Description:
 Triggers functions >> Packet-Capture-Start, Packet-Capture-Stop
 
 Description:
->Starts a Netsh Trace with the the scenarios InternetClient, InternetServer, NetConnection that captures packages to and etl file viewable in Microsoft Message Analyzer.
+>Starts a Netsh Trace with the the scenarios InternetClient, InternetServer, NetConnection which captures packets to an etl file viewable in Microsoft Message Analyzer.
 ---
 ### Scan Registry
 Triggers functions >> Scan-Registry
