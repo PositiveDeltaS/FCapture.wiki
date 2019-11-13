@@ -80,27 +80,29 @@ HKCU\Software\Microsoft\Windows\CurrentVersion\RunOnce
 Triggers functions >> KeyWord-Search
 
 Description:
->Locates and exports the WordWheelQuery registry key at:
+>Locates and exports the WordWheelQuery registry key at:  
 HKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\WordWheelQuery
 ---
 ### UserAssist Info
 Triggers functions >> UserAssist
 
 Description:
->Locates and exports the UserAssist registry key at:
+>Locates and exports the UserAssist registry key at:  
 HKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\UserAssist
 ---
 ### SRUM Info
 Triggers functions >> SRUM
 
 Description:
->Gathers SRUM Information, (including Application resource usage, Energy usage (long term), Network connections, Network usage, and Push notification data) by locating and copying the SRUDB.dat file from *:\Windows\System32\sru\SRUDB.dat
+>Gathers SRUM Information, (including Application resource usage, Energy usage (long term), Network connections, Network usage, and Push notification data) by locating and copying the SRUDB.dat file from:  
+*:\Windows\System32\sru\
 ---
 ### Jump Lists
 Triggers functions >> Jump-List
 
 Description:
->For each user, locates and copies the jump list directory located at %AppData%\Microsoft\Windows\Recent
+>For each user, locates and copies the jump list directory located at:  
+%AppData%\Microsoft\Windows\Recent
 ---
 ### Windows Services
 Triggers functions >> Windows-Services
@@ -124,32 +126,33 @@ Description:
 Triggers functions >> Network-Share-Info
 
 Description:
->Exports the following registry keys, for each user, (if they exist):
-HKCU\Network
+>Exports the following registry keys, for each user, (if they exist):  
+HKCU\Network  
 HKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\MountPounts2
 ---
 ### Shellbags
 Triggers functions >> Shellbags
 
 Description:
->Exports the following registry keys, for each user, (if they exist):
-HKCU\Software\Microsoft\Windows\Shell\BagMRU
+>Exports the following registry keys, for each user, (if they exist):  
+HKCU\Software\Microsoft\Windows\Shell\BagMRU  
 HKCU\Software\Microsoft\Windows\Shell\Bags
 ---
 ### RDP Cache
 Triggers functions >> Remote-Desktop
 
 Description:
->For each user, locates and copies the folder (and all of its contents) located at:
+>For each user, locates and copies the folder (and all of its contents) located at:  
 *:\Users\*\AppData\Local\Microsoft\Terminal Server Client\Cache
 ---
 ### MRU Lists
 Triggers functions >> MRU
 
 Description:
->Exports the following registry keys, for each user, (if they exist):
-HKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\ComDlg32\OpenSavePidlMRU
-HKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\ComDlg32\LastVisitedPidlMRU
-HKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\RecentDocs
-HKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\RunMRU
-HKCU\Software\Microsoft\Internet Explorer\TypedURLs
+>Exports the following registry keys, for each user, (if they exist):  
+HKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\ComDlg32\OpenSavePidlMRU  
+HKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\ComDlg32\LastVisitedPidlMRU  
+HKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\RecentDocs  
+HKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\RunMRU  
+HKCU\Software\Microsoft\Internet Explorer\TypedURLs  
+---
