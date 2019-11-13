@@ -51,3 +51,28 @@ Triggers functions >> Swap-Files
 Description:
 >Uses [WinPmem](https://winpmem.velocidex.com/) to create a live image copy of the device's physical memory and swap files. This can be enabled with or with the Memory Imaging checkbox as both memory and swap files are collected at the same time. See also Memory Imaging.
 ---
+### Screenshot Windows
+Triggers functions >> Screenshot
+
+Description:
+>Calls a macro function to take screenshots of the open windows/desktop and cycle through each of them, saving each screenshot as a jpg.  
+---
+### Scheduled Tasks
+Triggers functions >> Scheduled-Tasks
+
+Description:
+>Extracts and copies the .xml files/directories that represent scheduled tasks from the "C:\Windows\System32\Tasks" folder.
+---
+### Autorun Items
+Triggers functions >> Autorun-Items
+
+Description:
+>Records registry keys associated with autorun items, or registry keys that launch programs or applications during the boot process. Some common autorun locations include: 
+HKLM\Software\Microsoft\Windows\CurrentVersion\Runonce
+HKLM\Software\Microsoft\Windows\CurrentVersion\policies\Explorer\Run
+HKLM\Software\Microsoft\Windows\CurrentVersion\Run
+HKCU\Software\Microsoft\Windows NT\CurrentVersion\Windows\Run
+HKCU\Software\Microsoft\Windows\CurrentVersion\Run
+HKCU\Software\Microsoft\Windows\CurrentVersion\RunOnce
+(ProfilePath)\Start Menu\Programs\Startup
+---
