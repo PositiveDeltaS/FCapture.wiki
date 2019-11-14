@@ -1,5 +1,6 @@
 # About Features
 After executing F-Capture and clicking Accept, there is the option "Advanced" button.  This describes what each checkbox does and the functions it triggers.
+<img src="https://github.com/PositiveDeltaS/FCapture/blob/master/advanced.png"/>
 
 Template
 ### <feature name >
