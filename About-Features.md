@@ -56,7 +56,7 @@ Description:
 Triggers functions >> Screenshot
 
 Description:
->Calls a macro function to take screenshots of the open windows/desktop and cycle through each of them, saving each screenshot as a jpg.  
+>Calls a macro function to take screenshots of every current open windows/desktop and cycle through each of them, saving each screenshot as a jpg.  
 ---
 ### Scheduled Tasks
 Triggers functions >> Scheduled-Tasks
