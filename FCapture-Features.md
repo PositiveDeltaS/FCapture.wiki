@@ -14,6 +14,19 @@ After executing F-Capture and clicking "Accept", there is the "Advanced" option 
 * [Scheduled Tasks](#Scheduled-Tasks)
 * [Autorun Items](#Autorun-items)
 * [Keyword Searches](#Keyword-Searches)
+* [UserAssist Info](#UserAssist-Info)
+* [SRUM Info](#SRUM-Info)
+* [Jump Lists](#Jump-Lists)
+* [Windows Services](#Windows-Services)
+* [Active Processes](#Active-Processes)
+* [Prefetch Files](#Prefetch-Files)
+* [Network Share Info](#Prefetch-File)
+* [Shellbags](#Shellbags)
+* [RDP Cache](#RDP-Cache)
+* [MRU Lists](#MRU-Lists)
+* [Browser Data](#Browser-Data)
+* [Peripheral Devices](#Peripheral-Devices)
+* [Filesystem Info](#Filesystem-Info)
 
 Template
 ### <feature name >
