@@ -1,5 +1,5 @@
 # About Features
-After executing F-Capture and clicking Accept, there is the option "Advanced" button.  This describes what each checkbox does and the functions it triggers.
+After executing F-Capture and clicking "Accept", there is the "Advanced" option button. This button describes what each checkbox does and the functions it triggers.
 <img src="https://github.com/PositiveDeltaS/FCapture/blob/master/advanced.png"/>
 
 Template
@@ -157,3 +157,14 @@ HKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\RecentDocs
 HKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\RunMRU  
 HKCU\Software\Microsoft\Internet Explorer\TypedURLs  
 ---
+### Browser Data
+Triggers functions >> Browser-Data-Retrieval
+
+Description: 
+>For each user that has the associated paths browser paths, copy all contents from the folders: 
+*:\Users\*\AppData\Local\Packages\Microsoft.MicrosoftEdge_8wekyb3d8bbwe\AC\MicrosoftEdge\User\Default
+*:\Users\*\AppData\Local\Google\Chrome\User Data\Default
+*:\Users\*\AppData\Roaming\Mozilla\Firefox\Profiles
+*:\Users\*\AppData\Roaming\Opera Software\Opera Stable
+---
+### Peripheral Devices
