@@ -2,6 +2,19 @@
 After executing F-Capture and clicking "Accept", there is the "Advanced" option button. This button describes what each checkbox does and the functions it triggers.
 <img src="https://github.com/PositiveDeltaS/FCapture/blob/master/advanced.png"/>
 
+# List of features
+* [Drive Imaging](#Drive-Imaging)  
+* [File Associations](#File-Associations)  
+* [Memory Imaging](#Memory-Imaging)
+* [Network Interfaces](#Network-Interfaces)
+* [Packet Capture](#Packet-Capture)
+* [Scan Registry](#Scan-Registry)
+* [Swap Files](#Swap-Files)
+* [Screenshot Windows](#Screenshot-Windows)
+* [Scheduled Tasks](#Scheduled-Tasks)
+* [Autorun Items](#Autorun-items)
+* [Keyword Searches](#Keyword-Searches)
+
 Template
 ### <feature name >
 Triggers functions >> xxxxxxxxx
@@ -77,7 +90,7 @@ HKCU\Software\Microsoft\Windows\CurrentVersion\Run
 HKCU\Software\Microsoft\Windows\CurrentVersion\RunOnce
 (ProfilePath)\Start Menu\Programs\Startup
 ---
-### Keywork Searches
+### Keyword Searches
 Triggers functions >> KeyWord-Search
 
 Description:
