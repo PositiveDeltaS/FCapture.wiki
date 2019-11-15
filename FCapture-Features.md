@@ -26,7 +26,7 @@ After executing F-Capture and clicking "Accept", there is the "Advanced" option 
 * [MRU Lists](#MRU-Lists)
 * [Browser Data](#Browser-Data)
 * [Peripheral Devices](#Peripheral-Devices)
-* [Filesystem Info](#Filesystem-Info)
+* [File System Info](#File-System-Info)
 
 Template
 ### <feature name >
@@ -199,7 +199,7 @@ Triggers functions >> Peripheral-Devices
 Description:
 >Exports a CSV list of all peripheral devices installed to peripheral-devices.csv
 ---
-### Filesystem Info
+### File System Info
 Triggers functions >> Filesystem-info
 
 Description:
