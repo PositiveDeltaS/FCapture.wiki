@@ -161,10 +161,14 @@ HKCU\Software\Microsoft\Internet Explorer\TypedURLs
 Triggers functions >> Browser-Data-Retrieval
 
 Description: 
->For each user that has the associated paths browser paths, copy all contents from the folders: 
+>For each user that has the associated browser paths, copy all contents from the folders: 
 *:\Users\*\AppData\Local\Packages\Microsoft.MicrosoftEdge_8wekyb3d8bbwe\AC\MicrosoftEdge\User\Default
 *:\Users\*\AppData\Local\Google\Chrome\User Data\Default
 *:\Users\*\AppData\Roaming\Mozilla\Firefox\Profiles
 *:\Users\*\AppData\Roaming\Opera Software\Opera Stable
 ---
 ### Peripheral Devices
+Triggers functions >> Peripheral-Devices
+
+Description:
+>Exports a CSV list of all peripheral devices installed to peripheral-devices.csv
