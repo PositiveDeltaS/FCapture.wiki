@@ -185,3 +185,9 @@ Triggers functions >> Peripheral-Devices
 
 Description:
 >Exports a CSV list of all peripheral devices installed to peripheral-devices.csv
+---
+### Filesystem Info
+Triggers functions >> Filesystem-info
+
+Description:
+>Exports file system information to Filesystem-Info.csv
