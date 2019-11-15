@@ -1,7 +1,7 @@
 Welcome to the FCapture wiki!
 
 **User Guide**
-* [F-Capture Features](https://github.com/PositiveDeltaS/FCapture/wiki/About-Features)
+* [F-Capture Features](https://github.com/PositiveDeltaS/FCapture/wiki/FCapture-Features)
 
 **How to :** 
 * [Git Commands and Flow](https://github.com/PositiveDeltaS/FCapture/wiki/Git-Command-and-Flow)
