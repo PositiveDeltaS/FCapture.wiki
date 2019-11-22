@@ -1,7 +1,7 @@
 # F-Capture Features
 After executing F-Capture and clicking "Accept", you may perform many different actions. By default, the scan button has all features enabled. There is also an "Advanced" option button that allows users to customize their scan. This button describes what each checkbox does and the functions it triggers.
 
-<img src="https://github.com/PositiveDeltaS/FCapture/blob/master/advanced.png"/>
+<img src="https://user-images.githubusercontent.com/32377243/69399902-b7709500-0ca4-11ea-870c-d7e286305c39.png"/>
 
 # List of features
 * [Active Processes](#Active-Processes)
